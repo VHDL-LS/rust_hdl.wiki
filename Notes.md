@@ -7,3 +7,5 @@
 
 # Various improvements
 - When the same file is mapped to several libraries duplicate references are send to LSP client, filter out unique ones
+- Add all enum variants when explicitly using enum;
+- Add implicit functions for type when used such as to_string/file_open;
