@@ -13,3 +13,4 @@
 - Re-analyze package when body disappears or appears to detect missing deferred constant or package body
 - Only re-analyze files which are sensitive to change and not all files with errors.
 - Keep track of design units individually instead of files to avoid re-analysis when changing the architecture but not the entity in the same file.
+- Clear old references when resolving names.
