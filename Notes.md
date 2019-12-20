@@ -12,5 +12,9 @@
 # Incremental analysis
 - Re-analyze package when body disappears or appears to detect missing deferred constant or package body
 - Only re-analyze files which are sensitive to change and not all files with errors.
+  - Units doing 'use library.missing' would be sensitive to 'missing' appearing in the library. 
+  - Units would be sensitive to changes in a library when doing 'use library.all'
+  - Units would be sensitive to missing libraries when doing 'library missing'
 - Keep track of design units individually instead of files to avoid re-analysis when changing the architecture but not the entity in the same file.
 - Clear old references when resolving names.
+
