@@ -7,5 +7,9 @@
 
 # Various improvements
 - When the same file is mapped to several libraries duplicate references are send to LSP client, filter out unique ones
-- Add all enum variants when explicitly using enum;
 - Add implicit functions for type when used such as to_string/file_open;
+
+# Incremental analysis
+- Re-analyze package when body disappears or appears to detect missing deferred constant or package body
+- Only re-analyze files which are sensitive to change and not all files with errors.
+- Keep track of design units individually instead of files to avoid re-analysis when changing the architecture but not the entity in the same file.
