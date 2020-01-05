@@ -8,3 +8,31 @@
 # Various improvements
 - When the same file is mapped to several libraries duplicate references are send to LSP client, filter out unique ones
 - Add implicit functions for type when used such as to_string/file_open;
+
+
+# Things to test
+## Duplicated aliases
+```vhdl
+    function f1 return natural is
+    begin
+      return 0;
+    end function;
+
+    function f2 return natural is
+    begin
+      return 0;
+    end function;
+
+    -- Ok since f1 is the same function
+    alias bar is f1[return natural];
+    alias bar is f1[return natural];
+
+    -- Homograph since nonoverload is not overloaded
+    constant nonoverload : natural := 0;
+    alias homo1 is nonoverload;
+    alias homo1 is nonoverload;
+
+    -- Not ok since f1 and f2 are different functions with the same signature
+    alias homo2 is f1[return natural];
+    alias homo2 is f2[return natural];
+```
