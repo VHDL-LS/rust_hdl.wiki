@@ -36,3 +36,8 @@
     alias homo2 is f1[return natural];
     alias homo2 is f2[return natural];
 ```
+
+# Signatures and overloaded names
+- Ensure signatures are resolved down to base type when compared (flatten alias and subtypes)
+- Add implicit definitions of to_string for scalar and array types to not cause example project breakage
+- Differ between subprogram declarations and definitions. Overwrite declaration upon definition and do not complain about duplicate declaration.
