@@ -43,6 +43,11 @@ The first step is to parse the VHDL code into a syntax tree representing the lex
 The syntax tree contains source location information that allows the mapping of every element to its original source position.
 Parsing can be done in parallel at the granularity of individual files.
 
+```vhdl
+-- Is foo an array of a function, at parsing time we cannot know
+value := foo(1);
+```
+
 ### 2. Analysis
 Relevant sub-modules: `analysis`
 
