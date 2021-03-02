@@ -20,6 +20,7 @@ The main focus is VHDL-2008 and above as it is the most practically interesting.
   - Do not assume your mental model of VHDL is correct without reading the LRM.
   - Starting work without studying the LRM can lead to architectural dead ends.
 - All features must have good quality unit test proving they continue to work as intended.
+  - The test should be nice to read and not be a burden to maintain but also cover the functionality.
 
 # Architecture
 
