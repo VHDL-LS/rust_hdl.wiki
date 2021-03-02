@@ -27,7 +27,7 @@ The main focus is VHDL-2008 and above as it is the most practically interesting.
 ## Major design goals
 The main driver for the `vhdl_lang` architecture is to be a good fit for a language server. This poses a few driving requirements:
 
-- The entire VHDL syntax-tree should be in memory and be queryable. 
+- The entire VHDL syntax-tree should be in memory and be query-able. 
 - Syntax errors occur while typing new code and must be recoverable.
 - A VHDL code change should only require a small update of the in-memory AST.
 
