@@ -7,7 +7,7 @@ The project also aims to develop a fully featured language server based on a reu
 The VHDL parsing & analysis library is intended to be able to be re-used by other open source projects that also need such functionally.
 The idea is that the investment in parsing & analyzing VHDL can be shared by many projects.
 
-The choice of having the language server be the driving requirement behind the parsing & analysis library is the assumption that a language server is the most difficult requirement for such a library. A language server requires quick incremental re-analysis as well as robust handling of syntactically incorrect code as it is being edited. A fast and full featured language server also provides a lot of value to the users of VHDL.
+The choice of having the language server be the driving requirement behind the parsing & analysis library is the assumption that a language server is the most difficult requirement. A language server requires quick incremental re-analysis as well as robust handling of syntactically incorrect code as it is being edited. A fast and full featured language server also provides a lot of value to the users of VHDL.
 
 The main focus is VHDL-2008 and above as it is the most practically interesting. User who wants to stick to 93 subset and get errors for use of newer VHDL features are not a priority. Such features can be added if the interest exists as a linting pass.
 
