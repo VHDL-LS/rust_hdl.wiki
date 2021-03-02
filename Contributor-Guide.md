@@ -44,7 +44,7 @@ The syntax tree contains source location information that allows the mapping of 
 Parsing can be done in parallel at the granularity of individual files.
 
 ```vhdl
--- Is foo an array of a function, at parsing time we cannot know
+-- Is foo an array or a function, at parsing time we cannot know
 value := foo(1);
 ```
 
