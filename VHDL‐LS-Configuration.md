@@ -209,3 +209,7 @@ On **Unix machines** (Linux, macOS), you can use environment variables in paths:
 
 On **Windows machines**, use the `%NAME%` syntax instead:
 - Example: `files = ["%PROJECT_ROOT%/src/*.vhd"]`
+
+## Schema validation
+
+For IDE completion and correctness checking there is a [JSON Schema](https://github.com/VHDL-LS/rust_hdl/blob/master/schemas/vhdl_ls.schema.json) that can be used by tools like [taplo](https://taplo.tamasfe.dev) resp. [Even Better TOML](https://marketplace.visualstudio.com/items?itemName=tamasfe.even-better-toml).
