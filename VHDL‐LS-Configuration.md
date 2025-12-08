@@ -30,7 +30,7 @@ Controls the letter case used by the language server when providing code complet
 - **Valid values:**
   - `lower` or `snake` — lowercase (e.g., `signal_name`)
   - `upper` or `upper_snake` — UPPERCASE (e.g., `SIGNAL_NAME`)
-  - `pascal` or `upper_camel` — Pascal_Case (a.k.ka Pascal_Snake_Case) (e.g., `Signal_Name`)
+  - `pascal` or `upper_camel` — Pascal_Case (a.k.a Pascal_Snake_Case) (e.g., `Signal_Name`)
 
 > [!NOTE]
 > Pascal Case only considers underscore separators, so identifiers like `signalname` will be transformed into `Signalname`, **not** `SignalName`
