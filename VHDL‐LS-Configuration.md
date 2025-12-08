@@ -28,12 +28,12 @@ Controls the letter case used by the language server when providing code complet
 - **Required:** no
 - **Default:** (not set — the language server preserves original case without transformation)
 - **Valid values:**
-  - `lower` — lowercase (e.g., `signal_name`)
-  - `snake` — snake_case (e.g., `signal_name`)
-  - `upper` — UPPERCASE (e.g., `SIGNAL_NAME`)
-  - `upper_snake` — UPPER_SNAKE_CASE (e.g., `SIGNAL_NAME`)
-  - `pascal` — PascalCase (e.g., `SignalName`)
-  - `upper_camel` — UpperCamelCase (e.g., `SignalName`)
+  - `lower` or `snake` — lowercase (e.g., `signal_name`)
+  - `upper` or `upper_snake` — UPPERCASE (e.g., `SIGNAL_NAME`)
+  - `pascal` or `upper_camel` — Pascal_Case (a.k.ka Pascal_Snake_Case) (e.g., `Signal_Name`)
+
+> [!NOTE]
+> Pascal Case only considers underscore separators, so identifiers like `signalname` will be transformed into `Signalname`, **not** `SignalName`
 
 **Example:**
 ```toml
