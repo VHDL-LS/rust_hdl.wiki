@@ -111,7 +111,7 @@ exclude = ["src/experimental/*", "src/*_old.vhd"]
 
 ##### `is_third_party`
 
-Marks a library as third-party, which may affect how warnings and diagnostics are reported.
+Marks a library as third-party, which disables certain lints for this library.
 
 - **Type:** boolean
 - **Required:** no
