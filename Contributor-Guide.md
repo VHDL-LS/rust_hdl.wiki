@@ -1,3 +1,5 @@
+We welcome contributions from anyone who is genuinely interested in this project. Issues labeled good first issue are meant to help new contributors get involved with the project long-term, not to collect contributions. Please comment on an issue before working on it. Maintainers may decline or close contributions at their discretion, including when they don't appear to come from an interest in the project.
+
 # Purpose
 The purpose of this document is to help new contributors to get started on the project.
 We do this by providing a high level overview of the project goals, norms and architecture.
